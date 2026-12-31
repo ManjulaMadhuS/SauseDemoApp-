@@ -21,6 +21,8 @@ public class AddToCart extends BaseClass {
 		
 		product_obj.getCart_icon().click();
 		Reporter.log("clicked on cart-icon to see the producted added to cart",true);
+
+		//code is updated
 	}
 
 }
