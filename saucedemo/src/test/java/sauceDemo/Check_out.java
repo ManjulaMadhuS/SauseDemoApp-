@@ -51,5 +51,7 @@ public class Check_out extends BaseClass {
 		Reporter.log("clicked on check-out continue button",true);
 		cop.getFnsh_btn().click();
 		Reporter.log("check-out finished",true);
+		
+		//code modifieded
 	}
 }
